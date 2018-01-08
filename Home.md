@@ -12,5 +12,5 @@ Php Scrapper for mfinante.ro website
 [![Total Downloads](https://img.shields.io/packagist/dt/bytic/mfinante.svg?style=flat-square)](https://packagist.org/packages/bytic/mfinante)
 
 
-* [Usage example](https://github.com/ByTIC/mfinante/wiki/Usage-example)
 * [Installation](https://github.com/ByTIC/mfinante/wiki/Installation)
+* [Usage example](https://github.com/ByTIC/mfinante/wiki/Usage-example)
