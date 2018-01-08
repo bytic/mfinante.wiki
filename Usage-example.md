@@ -5,11 +5,11 @@ This is because of the use phantom JS browser to parse the javascript needed to 
 ##### Getting company data.
 ``` php
 use ByTIC\MFinante\MFinante;
-$companyData = MFinante::cif($companyCif); 
+$companyData = MFinante::cif($companyCif)->getContent(); 
 ```
 
 ##### Getting company balance sheet data.
 ``` php
 use ByTIC\MFinante\MFinante;
-$balanceSheetData = MFinante::balanceSheet($companyCif, $year); 
+$balanceSheetData = MFinante::balanceSheet($companyCif, $year)->getContent();
 ```
